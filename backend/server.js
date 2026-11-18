@@ -38,20 +38,6 @@ app.post("/api/chat", async (req,res)=> {
 
 });
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 const PORT = process.env.PORT;
 
 app.listen(PORT, () => 
