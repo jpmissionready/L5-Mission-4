@@ -16,6 +16,15 @@ import placeholderContent from "./assets/Placeholder.png";
 
 
 export default function App() {
+
+
+
+
+
+
+
+
+  
   const [jobTitle, setJobTitle] = useState("");
   const [message, setMessage] = useState("");
   const [conversation, setConversation] = useState([
@@ -101,6 +110,23 @@ export default function App() {
   function handleMessageChange(e) {
     setMessage(e.target.value);
   }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
   return (
     <>
