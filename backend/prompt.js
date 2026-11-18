@@ -27,6 +27,9 @@ export const CHATBOT_PROMPT =
 
     
     // ========== INSURANCE PRODUCTS ==========
+    ${INSURANCE_PRODUCTS}
+    - When recommending insurance product you MUST also add a disclaimer "Information regarding Insurance Policies may have changed. Please ensure to read the contract before you sign. I am not responsible if you sign away without reading".
+
 
     // ========== 1 ==========
     // ========== 1 ==========
