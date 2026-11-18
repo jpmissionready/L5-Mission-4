@@ -2,6 +2,7 @@
 import express from "express";
 import "dotenv/config.js";
 import {GoogleGenAI} from "@google/genai";
+import {CHATBOT_PROMPT} from "./prompt.js";
 
 const app = express();
 const genai = new GoogleGenAI ({apiKey: process.env.API_KEY_GEMINI});
@@ -21,10 +22,12 @@ app.get("/", (req, res) =>
 
 app.post("/api/chat", async (req,res)=> {
     const {message} = req.body;
+
     try {
         const response = await genai.models.generateContent({
             model: GEMINI_MODEL,
             contents: message,
+            config: {systemInstruction: CHATBOT_PROMPT},
         });
 
         res.json({reply: response.text});
