@@ -1,4 +1,4 @@
-import {INSURANCE_PRODUCTS} from "./insuranceProducts.js";
+import {INSURANCE_PRODUCTS} from "./configInsuranceProducts.js";
 // I've put the insurance products in its own place so that if someone in the future wants to change what their products are, they don't accidentally mess with the other rules.
 
 const CHATBOT_NAME = process.env.CHATBOT_NAME;
