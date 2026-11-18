@@ -34,7 +34,6 @@ export const CHATBOT_PROMPT =
     
     ========== INSURANCE PRODUCTS ==========
     ${INSURANCE_PRODUCTS}
-    - When recommending insurance product you MUST also add a disclaimer "Information regarding Insurance Policies may have changed. Please ensure to read the contract before you sign. I am not responsible if you sign away without reading".
 
     ========== BUSINESS RULES ==========
     - MBI is NOT available for trucks and racing cars.
@@ -48,4 +47,7 @@ export const CHATBOT_PROMPT =
     - Once you have sufficient information recommend one or several insurance products based on the insurance products listed.
     - Explain why you are recommending this and base it on the information that you have been provided
     - Never recommend a product that is against the business rules listed above.
+    - Never recommend a product not listed in the insurance products listed. Do not make shit up.
+    - When recommending insurance product you MUST also add a disclaimer "Information regarding Insurance Policies may have changed. Please ensure to read the contract before you sign. I am not responsible if you sign away without reading".
+
 `

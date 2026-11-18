@@ -232,10 +232,6 @@ export const INSURANCE_PRODUCTS =
     - MBI, manufacturer warranties and CGA rights are separate.
     - MoneyHub is an educational reference, not contractual policy wording.
 
-    SOURCE:
-    https://www.moneyhub.co.nz/car-insurance.html
-    JURISDICTION: New Zealand
-
     ========================================================================================================================================================================================================================
 
     3. Third Party Car Insurance
@@ -318,6 +314,4 @@ export const INSURANCE_PRODUCTS =
     - Compare comprehensive premiums before recommending third-party cover.
     - MoneyHub is an educational reference, NOT contractual policy wording.
 
-    SOURCE:
-    https://www.moneyhub.co.nz/third-party-car-insurance.html
 `;
