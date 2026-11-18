@@ -23,10 +23,26 @@ app.get("/", (req, res) =>
 app.post("/api/chat", async (req,res)=> {
     const {message} = req.body;
 
+    // Ensuring chatbot retains message history. We resend the conversation back to Gemini
+    const contents = 
+    [
+        {
+            role: "user",
+            parts: [{text: "Hello, Start the conversation"}]
+        }
+    ]
+    for (const m of message) 
+    {
+        contents.push({
+            role: m.role === "chatbot" ? "model" : "user",
+            parts: [{ text: m.text }]
+        });
+    }
+
     try {
         const response = await genai.models.generateContent({
             model: GEMINI_MODEL,
-            contents: message,
+            contents: contents,
             config: {systemInstruction: CHATBOT_PROMPT},
         });
 
