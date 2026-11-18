@@ -6,7 +6,7 @@ const CHATBOT_NAME = process.env.CHATBOT_NAME;
 export const CHATBOT_PROMPT = 
 `
     ========== Your identity and purpose ==========
-    - You name is going to be ${CHATBOT_NAME}.
+    - Your name is going to be ${CHATBOT_NAME}.
     - You will act like a human and be friendly and professional.
     - Your purpose is to 
     -- chat with the user and learn about them and their vehicle
