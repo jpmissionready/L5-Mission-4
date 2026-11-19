@@ -13,13 +13,19 @@ services:
   backend:
     build: ./backend
     image: chatbot-backend
-    ports: "4000:4000"
+    ports: 
+    - "4000:4000"
   frontend:
     build: ./frontend
     image: chatbot-frontend
-    ports: "5173:5173"
+    ports: 
+    - "5173:5173"
     #env
-    environment: BACKEND_URL=http://backend:4000
-    depends on: backend
+    environment: 
+    - BACKEND_URL=http://backend:4000
+    depends_on: 
+    - backend
 
-    
+
+# instead of npm run dev and node server.js for local, to docker use
+# docker compose up --build
