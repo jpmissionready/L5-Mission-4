@@ -1,0 +1,25 @@
+# When doing this
+#   Parent
+#     Child
+#       SubChild
+#     Child
+#       Subchild
+# spaces matter
+
+
+#   List to build and run
+services: 
+
+  backend:
+    build: ./backend
+    image: chatbot-backend
+    ports: "4000:4000"
+  frontend:
+    build: ./frontend
+    image: chatbot-frontend
+    ports: "5173:5173"
+    #env
+    environment: BACKEND_URL=http://backend:4000
+    depends on: backend
+
+    

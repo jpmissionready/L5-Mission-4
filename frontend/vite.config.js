@@ -5,6 +5,7 @@ import { defineConfig } from "vite";
 export default defineConfig({
   plugins: [react()],
   server: {
-    proxy: { "/api": "http://localhost:4000" },
+    proxy: { "/api": process.env.BACKEND_URL || "http://localhost:4000" }, // attempt process.env.backendurl first if doesnt wrok go back to localhost
+    // proxy: { "/api": "http://localhost:4000" },
   },
 });
