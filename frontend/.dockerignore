@@ -1,0 +1,8 @@
+# Whatever is down here won't get copied from our local copy when containing
+node_modules
+
+
+# docker build -t chatbot-frontend ./frontend  - build and call it (-t) chatbot-frontend use frontend folder
+# docker run -p 5173:5173 chatbot-frontend - run what we built (above) port 5173
+
+# 5173:5173 connect docker port 5173 to pc port 5173
