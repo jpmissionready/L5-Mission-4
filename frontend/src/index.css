@@ -4,6 +4,7 @@
   margin: 0;
   padding: 0;
 }
+
 .ai-interviewer {
   width: 30%;
   margin: 0 auto;
@@ -21,8 +22,12 @@
   white-space: pre-wrap; /* keeps the line breaks in the feedback */
 }
 .transcript .me {
-  color: black;
+  color: grey
 }
+.transcript div {
+  color: #0073cf;
+}
+
 .transcript ul {
   padding-left: 20px;
   margin-bottom: 12px;

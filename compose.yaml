@@ -29,3 +29,6 @@ services:
 
 # instead of npm run dev and node server.js for local, to docker use
 # docker compose up --build
+
+# http://192.168.68.159:5173/
+# http://chatbot.tina/
