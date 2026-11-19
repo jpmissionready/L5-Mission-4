@@ -1,0 +1,7 @@
+# Whatever is down here won't get copied from our local copy when containing
+node_modules
+
+
+
+# docker build -t chatbot-backend ./backend - build and call it (-t) chatbot-backend use backend folder
+# docker run -p 4000:4000 chatbot-backend - run what we built (above) port 4000
